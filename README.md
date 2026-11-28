@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%2C%20I%27m%20Hassan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20developer%20building%20production%20apps%20in%20public.&descAlignY=58&descAlign=50" alt="Hi, I'm Hassan" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=6,11,20&height=200&section=header&text=Muhammad%20Hassan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20developer%20building%20production%20apps%20in%20public.&descAlignY=58&descAlign=50" alt="Muhammad Hassan" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=2E9EF7&center=true&vCenter=true&width=700&lines=Frontend+Developer+%7C+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;I+build+fast%2C+clean%2C+production+apps.;MERN+Stack+Developer;Riyadh%2C+Saudi+Arabia" alt="Typing" />
 
