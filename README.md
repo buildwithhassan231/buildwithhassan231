@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%2C%20I%27m%20Hassan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20developer%20building%20production%20apps%20%E2%80%94%20and%20telling%20stories%20people%20feel%20%E2%80%94%20in%20public.&descAlignY=58&descAlign=50" alt="Hi, I'm Hassan" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%2C%20I%27m%20Hassan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20developer%20building%20production%20apps%20in%20public.&descAlignY=58&descAlign=50" alt="Hi, I'm Hassan" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=2E9EF7&center=true&vCenter=true&width=700&lines=Frontend+Developer+%7C+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;I+build+apps+that+people+use.;I+tell+stories+that+people+feel.;Riyadh%2C+Saudi+Arabia" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=2E9EF7&center=true&vCenter=true&width=700&lines=Frontend+Developer+%7C+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;I+build+fast%2C+clean%2C+production+apps.;MERN+Stack+Developer;Riyadh%2C+Saudi+Arabia" alt="Typing" />
 
 ![Real Estate Platforms](https://img.shields.io/badge/Real_Estate_Platforms-2563EB?style=for-the-badge&logo=home&logoColor=white)
 ![E-commerce](https://img.shields.io/badge/E--commerce-D97706?style=for-the-badge&logo=shopping-cart&logoColor=white)
 ![Charity & Healthcare](https://img.shields.io/badge/Charity_%26_Healthcare-7C3AED?style=for-the-badge&logo=heart&logoColor=white)
-![Motivational Reels](https://img.shields.io/badge/Motivational_Reels-DC2626?style=for-the-badge&logo=play&logoColor=white)
+![MERN Stack](https://img.shields.io/badge/MERN_Stack-16A34A?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Riyadh, Saudi Arabia](https://img.shields.io/badge/Riyadh%2C_Saudi_Arabia-F97316?style=for-the-badge&logo=map-pin&logoColor=white)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassan-merndev/)
@@ -65,24 +65,27 @@ const muhammadHassan = {
   stack: ["React.js", "Next.js", "TypeScript", "Tailwind CSS"],
   state: ["Zustand", "Redux"],
   backend: ["Node.js", "Express.js", "MongoDB", "MySQL"],
-  superpower: "Figma to pixel-perfect, RTL-ready, SEO-first product",
-  secretWeapon: "I know why people leave in the first 4 seconds — and how to make them stay",
+  focus: ["Multilingual English/Arabic (RTL)", "SSR & SEO", "Performance", "Figma to Code"],
   openTo: "Frontend Developer roles in Riyadh",
   hireable: true
 };
 ```
 
-> **“Your circle decides your level. Choose it like your life depends on it.”**
+I build responsive, production web applications — from e-commerce platforms to booking systems and charity platforms — with a focus on performance, SEO, and clean architecture. My work includes multilingual English/Arabic (RTL) apps for clients in Saudi Arabia and the Gulf region.
 
 ---
 
-## My Two Worlds
+## Professional Experience
 
-| 💻 Developer | 🎥 Storyteller |
-|---|---|
-| 3 years, 37 repos, production apps for Saudi & Gulf clients. Bidec (Aug 2025–Aug 2026), Techversol (Jun 2024–Jul 2025), Global Iconic (Feb–Nov 2023). ADSE Diploma, Aptech. | Power Of Silence — motivational Reels. Drive With Her — girl drives, animals listen. Chotu & Goat Gang — funny village Reels. Aakhri Khat — my 3-minute emotional short film. |
+| Role | Company | Period |
+|---|---|---|
+| Frontend Developer | Bidec Solutions | Aug 2025 – Aug 2026 |
+| Frontend Developer | Techversol | Jun 2024 – Jul 2025 |
+| Full Stack Engineer | Global Iconic | Feb 2023 – Nov 2023 |
 
-A developer who understands retention, hooks and the first 4 seconds — that is why my UIs keep users, not just look good.
+**Bidec Solutions** — Developed and maintained production web applications using React.js, Next.js, and Tailwind CSS. Integrated REST APIs, implemented English/Arabic RTL interfaces using react-i18next across two international projects, and optimised performance with SSR, lazy loading, and code splitting. Collaborated with Laravel and Nest.js backend teams.
+
+**Education:** Advanced Diploma in Software Engineering (ADSE), Aptech — Oct 2021 – Nov 2024
 
 ---
 
@@ -127,6 +130,14 @@ Figma to Code  ████████████████████  96%
 <img src="https://github-profile-trophy.vercel.app/?username=buildwithhassan231&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
 
 </div>
+
+---
+
+## Why Hire Me?
+
+1. **Production, not tutorials** — My projects are live for real clients in Saudi Arabia and the Gulf region.
+2. **Multilingual & RTL expert** — English/Arabic interfaces, SSR, SEO, payments, dashboards.
+3. **Full picture** — Frontend specialist who can talk backend, APIs, databases & SEO in the same meeting.
 
 ---
 
