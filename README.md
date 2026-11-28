@@ -28,7 +28,7 @@
 <img width="49%" src="./assets/card-contributions.svg" alt="85 contributions in the last year" />
 <img width="49%" src="./assets/card-repos.svg" alt="37 public repos" />
 <img width="49%" src="./assets/card-experience.svg" alt="3 years experience" />
-<img width="49%" src="./assets/card-projects.svg" alt="4 live projects" />
+<img width="49%" src="./assets/card-projects.svg" alt="5+ projects delivered for clients" />
 
 ![2 stars earned](https://img.shields.io/badge/★_2-stars_earned-DC2626?style=for-the-badge)
 ![1 follower](https://img.shields.io/badge/1-follower-2563EB?style=for-the-badge)
@@ -115,6 +115,8 @@ Figma to Code  ████████████████████  96%
 | **🛒 Disposable Bazaar** | E-commerce — SSR for SEO, auth, product variants, checkout, wishlist & blog | [disposible-bazaar-persnal.vercel.app](https://disposible-bazaar-persnal.vercel.app/) |
 | **💼 Personal Portfolio** | Developer portfolio — dark/light mode, dynamic projects, Framer Motion | [portfolio-nextjs-iota-dusky.vercel.app](https://portfolio-nextjs-iota-dusky.vercel.app) |
 | **🚕 Way To Haramain** | Hajj & Umrah transport booking — 3-step booking, route pricing, English/Arabic RTL | [waytoharamain.com](https://waytoharamain.com) |
+
+> Plus many more production web apps built in office roles — the projects above are the ones I can show publicly with live links.
 
 ---
 
